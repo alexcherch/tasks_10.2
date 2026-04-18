@@ -1,0 +1,17 @@
+[project]
+name = "tasks-10-2"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Alexander Potashev",email = "alexcherch0@gmail.com"}
+]
+requires-python = "^3.14"
+dependencies = [
+]
+
+[tool.poetry]
+packages = [{include = "tasks_10"}]
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
